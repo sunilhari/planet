@@ -13,7 +13,7 @@
     "astronomy-engine": "^2.1.19",
     "express": "^5.2.1",
     "three": "^0.186.0",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "vite": "^8.3.0"
